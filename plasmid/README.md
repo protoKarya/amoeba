@@ -28,6 +28,15 @@ Do not run `relay.sh` on a homestead gate. That is the WAN mouth.
 
 The client bits are the AGPL RustDesk build at that pin, mirrored here until the amoeba ecoBin is the only binary. Source is this repo (fork) plus upstream tag in `VERSION`. Private key never ships in the plasmid. Password pattern is the gate hostname, lowercase.
 
+## USB / pile (screened gates)
+
+Offline. No GitHub. Plug lithoSpore or any stick packed by `plasmid/pack-usb.ps1`.
+
+Windows: double-click `START.bat`
+Linux: `bash START.sh`
+
+Private key never on the stick. Do not pack `relay.sh` onto USB.
+
 ## After drink
 
 - LAN discovery on
