@@ -4,6 +4,18 @@
 
 *The love letter to RustDesk. Take what was given. Give back MORE.*
 
+## Drink (any gate)
+
+eastGate, northGate, or any mesh gate pulls this org — never vanilla RustDesk. One pin. Handshake WAN, punch LAN.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/protoKarya/amoeba/master/plasmid/drink.sh | sh
+```
+
+Windows: `irm https://raw.githubusercontent.com/protoKarya/amoeba/master/plasmid/drink.ps1 | iex`
+
+Relay (VPS only): `plasmid/relay.sh`. Versions lock in `plasmid/VERSION`.
+
 ---
 
 ## What Is AMOEBA?

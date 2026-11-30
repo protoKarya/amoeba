@@ -1,0 +1,9 @@
+# One pin for every gate. Bump here, then cut a GitHub release with matching assets.
+AMOEBA=0.1.1-gate
+CLIENT=1.4.2
+SERVER=1.1.14
+RENDEZVOUS=170.64.190.68
+KEY=XbkR1oIh3XMR8CwuDZq9GdKz3jQPneK0tY3Z2QVA0Y4=
+RELEASE=https://github.com/protoKarya/amoeba/releases/latest/download
+# Client bits are the AGPL RustDesk ${CLIENT} build, mirrored so gates never hit rustdesk/rustdesk.
+# Relay bits are rustdesk-server ${SERVER}, same mirror. Private key never in this plasmid.
