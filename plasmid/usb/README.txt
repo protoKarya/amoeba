@@ -1,16 +1,19 @@
-AMOEBA USB / pile inject
-========================
+AMOEBA on lithoSpore — Windows AND Linux
+========================================
 
-For gates that are NOT fully headless: plug this stick in, start AMOEBA, leave it running.
-Do not run relay.sh from USB. Do not copy any private key onto this stick.
+Private key never on this stick. Do not run relay.sh from USB.
 
-Windows (screened):  double-click START.bat
-Linux (screened):    bash START.sh
+WINDOWS gate (northGate / screened PC)
+  Double-click  START.bat
+  or USB root   amoeba-start.cmd
+  Uses amoeba-client-x86_64.exe
 
-It installs the pinned client from this stick (offline — no GitHub),
-points rendezvous at golgiSydney, turns on LAN punch 21118,
-sets permanent password = this machine's hostname in lowercase,
-and starts the GUI so you can read the ID.
+LINUX gate (eastGate and other x86_64 / aarch64 machines)
+  bash START.sh
+  or USB root   bash amoeba-start.sh
+  Tries .deb first (Debian/Ubuntu), then .AppImage
 
-Headless gates with SSH still drink:
-  curl -fsSL https://raw.githubusercontent.com/protoKarya/amoeba/master/plasmid/drink.sh | sh
+It installs from this stick (offline), handshake golgiSydney, LAN punch 21118,
+password = hostname lowercase, starts the GUI so you can read the ID.
+
+Headless SSH still: curl -fsSL https://raw.githubusercontent.com/protoKarya/amoeba/master/plasmid/drink.sh | sh

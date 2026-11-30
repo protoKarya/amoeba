@@ -15,7 +15,9 @@ Copy-Item -Force (Join-Path $Here 'RustDesk2.toml') (Join-Path $Dest 'RustDesk2.
 foreach ($n in @(
     'amoeba-client-x86_64.exe',
     'amoeba-client-x86_64.deb',
-    'amoeba-client-aarch64.deb'
+    'amoeba-client-aarch64.deb',
+    'amoeba-client-x86_64.AppImage',
+    'amoeba-client-aarch64.AppImage'
   )) {
   $out = Join-Path $Dest $n
   if (-not (Test-Path $out)) {
